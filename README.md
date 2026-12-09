@@ -12,7 +12,7 @@ Forked from [`ethanplusai/harvey`](https://github.com/ethanplusai/harvey) at MIT
 
 - **GitHub Repository:** https://github.com/sahilrawat1415-cell/EDXSO-ASSIGNMENT_2
 - **Demo Video Walkthrough (8m 46s):** https://drive.google.com/file/d/1BoIMEuBvKk8L7mvihRMcslaEREL6qNTw/view?usp=sharing
-- **Live Deployed URL (Cloudflare Tunnel -> Self-Hosted Ollama `qwen3:4b`):** https://suits-nerve-hans-virtually.trycloudflare.com *(active whenever the host laptop runs `ollama serve`, `harvey dashboard`, and `cloudflared`; zero cloud AI fallback)*
+- **Live Deployed URL (Cloudflare Tunnel -> Self-Hosted Ollama `qwen3:4b`):** https://carefully-populations-ecological-committees.trycloudflare.com *(active whenever the host laptop runs `ollama serve`, `harvey dashboard`, and `cloudflared`; zero cloud AI fallback)*
 - **Cloudflare Worker Deployment (`harvey-local`):** https://harvey-local.harvey-sahil.workers.dev *(deployed on Cloudflare Workers to proxy the tunnel and render a self-hosted offline status page when the host machine is asleep; note some regional ISPs block `*.workers.dev` TLS handshakes while `trycloudflare.com` resolves cleanly)*
 - **Localhost URL:** `http://127.0.0.1:5555` *(preserved v0.3.0 UI at `/legacy`)*
 
