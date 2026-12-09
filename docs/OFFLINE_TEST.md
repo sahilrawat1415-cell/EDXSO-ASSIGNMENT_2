@@ -37,7 +37,7 @@ To re-run the offline verification yourself (with `ollama serve` running locally
 | `icps_generated` | `3` |
 | `prospects_processed` | `2` |
 | `research_rows` | `6` |
-| `signals_classified` | `18` |
+| `signals_classified` | `22` |
 | `scores_computed` | `6` |
 | `problems_generated` | `2` |
 | `emails_generated` | `2` |
@@ -47,14 +47,14 @@ To re-run the offline verification yourself (with `ollama serve` running locally
 
 | Workflow (`task`) | Calls | Model / Host | Prompt Tokens | Output Tokens | Latency Range (ms) | Status |
 |---|---|---|---|---|---|---|
-| `business_profile` | 1 | `qwen3:4b` @ `http://127.0.0.1:11434` | 402 | 223 | 10,368 ms | `ok: true` |
-| `product_icp` | 3 | `qwen3:4b` @ `http://127.0.0.1:11434` | 339–342 | 241–259 | 5,470–5,813 ms | `ok: true` |
-| `prospect_research` | 6 | `qwen3:4b` @ `http://127.0.0.1:11434` | 235–260 | 88–135 | 2,241–3,356 ms | `ok: true` |
-| `buying_signals` | 6 | `qwen3:4b` @ `http://127.0.0.1:11434` | 393–441 | 163–238 | 3,837–5,453 ms | `ok: true` |
-| `prospect_scoring` | 6 | `qwen3:4b` @ `http://127.0.0.1:11434` | 351–424 | 71–162 | 2,002–3,875 ms | `ok: true` |
-| `problem_statement` | 2 | `qwen3:4b` @ `http://127.0.0.1:11434` | 234–269 | 47–92 | 1,473–2,669 ms | `ok: true` |
-| `personalised_email` | 2 | `qwen3:4b` @ `http://127.0.0.1:11434` | 349–429 | 147–178 | 3,631–4,400 ms | `ok: true` |
-| `reply_classification` | 3 | `qwen3:4b` @ `http://127.0.0.1:11434` | 415–437 | 59–63 | 1,621–1,937 ms | `ok: true` |
+| `business_profile` | 1 | `qwen3:4b` @ `http://127.0.0.1:11434` | 402 | 246 | 9,751 ms | `ok: true` |
+| `product_icp` | 3 | `qwen3:4b` @ `http://127.0.0.1:11434` | 360–363 | 268–300 | 5,775–6,511 ms | `ok: true` |
+| `prospect_research` | 6 | `qwen3:4b` @ `http://127.0.0.1:11434` | 235–260 | 88–135 | 2,206–3,187 ms | `ok: true` |
+| `buying_signals` | 6 | `qwen3:4b` @ `http://127.0.0.1:11434` | 404–463 | 177–257 | 3,996–5,672 ms | `ok: true` |
+| `prospect_scoring` | 6 | `qwen3:4b` @ `http://127.0.0.1:11434` | 354–447 | 84–149 | 2,212–3,375 ms | `ok: true` |
+| `problem_statement` | 2 | `qwen3:4b` @ `http://127.0.0.1:11434` | 233–308 | 48–53 | 1,448–1,790 ms | `ok: true` |
+| `personalised_email` | 2 | `qwen3:4b` @ `http://127.0.0.1:11434` | 348–424 | 137–174 | 3,207–4,137 ms | `ok: true` |
+| `reply_classification` | 3 | `qwen3:4b` @ `http://127.0.0.1:11434` | 415–437 | 60–63 | 1,595–1,822 ms | `ok: true` |
 
 *(Recent Ollama runtime timing telemetry also observed `821.65 tokens/s` prompt evaluation and `46.31 tokens/s` token generation on the warm `qwen3:4b` GPU slot.)*
 

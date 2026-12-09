@@ -8,6 +8,19 @@ Forked from [`ethanplusai/harvey`](https://github.com/ethanplusai/harvey) at MIT
 
 ---
 
+## Submission Links & Deployment
+
+- **GitHub Repository:** https://github.com/sahilrawat1415-cell/EDXSO-ASSIGNMENT_2
+- **Demo Video Walkthrough (8m 46s):** https://drive.google.com/file/d/1BoIMEuBvKk8L7mvihRMcslaEREL6qNTw/view?usp=sharing
+- **Deployment / Live Runtime:** Local / Self-Hosted only (`http://127.0.0.1:5555`). Per Assignment 2's strict zero-cloud-AI rule (*"All inference must happen on the user's computer or their own self-hosted hardware — if deployment is not feasible, provide a clearly documented local setup"*), Harvey Local runs `qwen3:4b` (2.5 GB) + `all-MiniLM-L6-v2` directly on your machine instead of calling any hosted cloud inference endpoint.
+  - To expose your own running local server temporarily over HTTPS for a live review session without moving inference to the cloud, you can run a self-hosted tunnel on your machine while `harvey dashboard` is running:
+    ```powershell
+    winget install Cloudflare.cloudflared
+    cloudflared tunnel --url http://127.0.0.1:5555
+    ```
+
+---
+
 ## Quick Start (Local Setup)
 
 ### Windows (PowerShell)
