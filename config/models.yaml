@@ -1,0 +1,48 @@
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+embedding_licence: Apache-2.0
+
+tiers:
+  minimal:
+    label: Minimal (CPU / < 8 GB RAM)
+    recommended_model: qwen3:1.7b
+    alternatives:
+      - qwen3:0.6b
+      - qwen3:1.7b
+    licence: Apache-2.0
+    min_ram_gb: 0
+    min_vram_gb: 0
+    notes: Smallest footprint for low-RAM laptops; classifiers run reliably, emails are simpler.
+
+  standard:
+    label: Standard Laptop (8-16 GB RAM or 4-6 GB VRAM)
+    recommended_model: qwen3:4b
+    alternatives:
+      - qwen3:1.7b
+      - qwen3:4b
+      - qwen3:8b
+    licence: Apache-2.0
+    min_ram_gb: 8
+    min_vram_gb: 4
+    notes: Default balanced configuration for ordinary laptops and 6 GB GPUs.
+
+  high_performance:
+    label: High Performance (>= 24 GB RAM, >= 20 GB Apple Silicon, or >= 8 GB VRAM)
+    recommended_model: qwen3:8b
+    alternatives:
+      - qwen3:4b
+      - qwen3:8b
+    licence: Apache-2.0
+    min_ram_gb: 24
+    min_vram_gb: 8
+    notes: Stronger reasoning for nuanced ICPs, signals, and personalised outreach.
+
+  workstation:
+    label: Workstation (>= 48 GB RAM, >= 32 GB Apple Silicon, or >= 16 GB VRAM)
+    recommended_model: qwen3:14b
+    alternatives:
+      - qwen3:8b
+      - qwen3:14b
+    licence: Apache-2.0
+    min_ram_gb: 48
+    min_vram_gb: 16
+    notes: Maximum quality for dedicated GPU workstations.

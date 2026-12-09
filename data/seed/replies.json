@@ -1,0 +1,128 @@
+[
+  {
+    "id": "rep-01",
+    "prospect_name": "Marcus Vance",
+    "company_name": "Apex Heating & Cooling",
+    "sender_email": "marcus@apexhvac.example",
+    "text": "Hi there — timing is actually pretty good. We just missed a bunch of weekend calls at our Mesa branch. Can you send over pricing for 3 locations and two times to chat Thursday afternoon?"
+  },
+  {
+    "id": "rep-02",
+    "prospect_name": "Hannah Brooks",
+    "company_name": "Brightline Performance Agency",
+    "sender_email": "hannah@brightlineagency.example",
+    "text": "Interesting timing — a client just broke their HubSpot form last Tuesday and burned $4k on Google Ads before we caught it. How does RevWatch handle multi-client accounts? Happy to look at a 15-min demo."
+  },
+  {
+    "id": "rep-03",
+    "prospect_name": "Derek Morales",
+    "company_name": "Redwood Commercial Roofing",
+    "sender_email": "derek@redwoodroof.example",
+    "text": "Yes, send me a walkthrough video or calendar link. Our estimators are drowning in manual spreadsheet bids right now."
+  },
+  {
+    "id": "rep-04",
+    "prospect_name": "Evan Gallagher",
+    "company_name": "Cobalt Cloud Analytics",
+    "sender_email": "evan@cobaltcloud.example",
+    "text": "We already run synthetic checks in Datadog and our marketing team doesn't have extra budget this quarter for another monitoring tool."
+  },
+  {
+    "id": "rep-05",
+    "prospect_name": "Priya Nair",
+    "company_name": "Vanguard Freight Logistics",
+    "sender_email": "priya@vanguardfreight.example",
+    "text": "We're locked into a 12-month contract with our current document tool until November, and frankly $799/mo feels steep unless it integrates directly with our ERP."
+  },
+  {
+    "id": "rep-06",
+    "prospect_name": "Dr. Claire Lin",
+    "company_name": "Harbor Dental Partners",
+    "sender_email": "claire@harbordental.example",
+    "text": "Does PulseDesk support HIPAA compliance and two-way sync with OpenDental? Most generic schedulers don't work with our dental practice software."
+  },
+  {
+    "id": "rep-07",
+    "prospect_name": "Cole Henderson",
+    "company_name": "Ironbridge Electrical Contractors",
+    "sender_email": "cole@ironbridgeelec.example",
+    "text": "Thanks for reaching out, but we're in the middle of our Q2 field software rollout. Please circle back in Q3 around September."
+  },
+  {
+    "id": "rep-08",
+    "prospect_name": "Owen Park",
+    "company_name": "Northwind B2B SaaS",
+    "sender_email": "owen@northwindsaas.example",
+    "text": "Appreciate the note — not a priority for us right now while we're focused on our SOC2 audit. Check back early next year."
+  },
+  {
+    "id": "rep-09",
+    "prospect_name": "Trevor Grant",
+    "company_name": "Summit Plumbing & Drain",
+    "sender_email": "trevor@summitplumbing.example",
+    "text": "Can't look at new tools until after peak summer season. Maybe ping me again in October."
+  },
+  {
+    "id": "rep-10",
+    "prospect_name": "Arthur Pendelton",
+    "company_name": "MegaCorp Global Enterprise",
+    "sender_email": "arthur@megacorpglobal.example",
+    "text": "Please remove me from your mailing list and do not contact anyone at MegaCorp again."
+  },
+  {
+    "id": "rep-11",
+    "prospect_name": "Pat Rivera",
+    "company_name": "Solo Blogger Studio",
+    "sender_email": "pat@soloblogger.example",
+    "text": "Unsubscribe please — this isn't relevant to my blog, take me off your list immediately."
+  },
+  {
+    "id": "rep-12",
+    "prospect_name": "Greg Dawson",
+    "company_name": "Crestview Landscaping & Snow",
+    "sender_email": "greg@crestviewland.example",
+    "text": "Stop emailing this address. Opt me out right away."
+  },
+  {
+    "id": "rep-13",
+    "prospect_name": "Nadia Ortiz",
+    "company_name": "Meridian Ortho Studio",
+    "sender_email": "nadia@meridianortho.example",
+    "text": "Automatic reply: I am out of office attending the AAO annual conference with limited access to email, returning on Monday April 20. For urgent clinic matters contact frontdesk@meridianortho.example."
+  },
+  {
+    "id": "rep-14",
+    "prospect_name": "Rachel Foster",
+    "company_name": "Beacon Physical Therapy",
+    "sender_email": "rachel@beaconpt.example",
+    "text": "OOO: Thanks for your email! I am away on annual leave through next Friday and will respond when I return."
+  },
+  {
+    "id": "rep-15",
+    "prospect_name": "Victor Chen",
+    "company_name": "Atlas Cold Storage",
+    "sender_email": "victor@atlascold.example",
+    "text": "Out of office until May 4th with no email access. Please resend next week if urgent."
+  },
+  {
+    "id": "rep-16",
+    "prospect_name": "Laura Kim",
+    "company_name": "Kestrel Fleet Maintenance",
+    "sender_email": "laura@kestrelfleet.example",
+    "text": "I handle garage dispatch, not commercial quoting software. You should reach out to our VP of Commercial, Devon Shaw (devon@kestrelfleet.example), who owns quoting tools."
+  },
+  {
+    "id": "rep-17",
+    "prospect_name": "Samir Kapoor",
+    "company_name": "Harborline Freight Tech",
+    "sender_email": "samir@harborlinetech.example",
+    "text": "I'm not the right person for web telemetry anymore — please connect with Tessa Morales (tessa.m@harborlinetech.example), our Head of Web Engineering."
+  },
+  {
+    "id": "rep-18",
+    "prospect_name": "Jordan Reed",
+    "company_name": "ClearPath Pest Control",
+    "sender_email": "jordan@clearpathpest.example",
+    "text": "Sounds interesting — can you email my ops manager Kelly Brooks (kelly@clearpathpest.example)? She evaluates all booking software for our Tampa branches."
+  }
+]

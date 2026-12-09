@@ -1,0 +1,49 @@
+company:
+  name: Northstar Revenue Systems
+  website: https://northstarrev.example
+  about_text: >
+    Northstar Revenue Systems builds privacy-first B2B operational intelligence tools
+    for mid-market services, SaaS, and logistics teams. Our platform combines
+    automated website diagnostics, SLA breach alerting, and local-first customer
+    workflow orchestration so growing revenue teams convert inbound demand without
+    bloated enterprise suites or vendor lock-in.
+  pages:
+    - company_pages/about.html
+    - company_pages/products.html
+
+products:
+  - name: PulseDesk Booking Engine
+    price_band: "$299–$799 / mo"
+    description: >
+      Drop-in real-time appointment scheduling, automated SMS/email reminders, and
+      lead-capture routing for multi-location service businesses and agencies that
+      currently rely on static contact forms or slow manual callbacks.
+    features:
+      - Instant website widget with zero-redirect calendar booking
+      - Automatic CRM sync and missed-call text-back
+      - Multi-branch routing and technician/consultant assignment
+      - Conversion tracking for Google Ads and Meta Pixel campaigns
+
+  - name: RevWatch Site & Stack Monitor
+    price_band: "$499–$1,499 / mo"
+    description: >
+      Continuous web telemetry, agency attribution auditing, and conversion-leak
+      monitoring for B2B marketing teams and SaaS operators running paid acquisition
+      without full-time RevOps engineers.
+    features:
+      - Broken funnel, slow checkout, and tag-dropout alerts
+      - Ad-pixel and attribution health checks across landing pages
+      - Weekly executive digest of competitor tech changes
+      - Automated QA before campaign launches
+
+  - name: OpsFlow Quote-to-Cash
+    price_band: "$799–$2,400 / mo"
+    description: >
+      Guided digital quoting, e-signature approvals, and automated invoice follow-ups
+      for regional logistics, commercial contractors, and B2B field operators still
+      sending PDF estimates manually.
+    features:
+      - Interactive pricing builder with good/better/best tiers
+      - One-click contract signature and deposit collection
+      - Automated overdue quote reminders and ERP export
+      - Branch-level margin and close-rate analytics
