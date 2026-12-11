@@ -8,18 +8,13 @@ Forked from [`ethanplusai/harvey`](https://github.com/ethanplusai/harvey) at MIT
 
 ---
 
-## Submission Links & Deployment
+## Submission Links & Execution Model
 
 - **GitHub Repository:** https://github.com/sahilrawat1415-cell/EDXSO-ASSIGNMENT_2
 - **Demo Video Walkthrough (8m 46s):** https://drive.google.com/file/d/1BoIMEuBvKk8L7mvihRMcslaEREL6qNTw/view?usp=sharing
-- **Live Deployed URL (Cloudflare Tunnel -> Self-Hosted Ollama `qwen3:4b`):** https://analytical-canberra-webster-corrected.trycloudflare.com *(active whenever the host laptop runs `ollama serve`, `harvey dashboard`, and `cloudflared`; zero cloud AI fallback)*
-- **Cloudflare Worker Deployment (`harvey-local`):** https://harvey-local.harvey-sahil.workers.dev *(deployed on Cloudflare Workers to proxy the tunnel and render a self-hosted offline status page when the host machine is asleep; note some regional ISPs block `*.workers.dev` TLS handshakes while `trycloudflare.com` resolves cleanly)*
 - **Localhost URL:** `http://127.0.0.1:5555` *(preserved v0.3.0 UI at `/legacy`)*
 
-Per Assignment 2's strict zero-cloud-AI rule (*"All inference must happen on the user's computer or their own self-hosted hardware"*), Harvey Local runs `qwen3:4b` (2.5 GB) + `all-MiniLM-L6-v2` directly on your machine instead of calling any hosted cloud inference endpoint. To re-open the Cloudflare tunnel after a reboot while `harvey dashboard` runs:
-```powershell
-& "$env:LOCALAPPDATA\Programs\cloudflared\cloudflared.exe" tunnel --url http://127.0.0.1:5555
-```
+Per Assignment 2's strict zero-cloud-AI rule (*"All inference must happen on the user's computer or their own self-hosted hardware"*), Harvey Local runs `qwen3` + `all-MiniLM-L6-v2` directly on your machine (or inside the self-contained `Dockerfile` container) instead of calling any hosted cloud inference endpoint. Anyone can clone this repository and run the full stack locally or in Docker without API keys.
 
 ---
 
@@ -40,6 +35,14 @@ python -m harvey dashboard
 Open **`http://127.0.0.1:5555`** in your browser.
 
 *(Developer hot-reload mode: run `python -m harvey dashboard` on `:5555` and `cd frontend && npm run dev` on `:5173`.)*
+
+### Self-Hosted Docker (Local or Cloud VM)
+Runs FastAPI, the built React dashboard, SQLite, `all-MiniLM-L6-v2`, and local Ollama (`qwen3:1.7b` by default, configurable via `HARVEY_MODEL`) inside a single container:
+```bash
+docker build -t harvey-local .
+docker run -p 7860:7860 harvey-local
+```
+Open **`http://127.0.0.1:7860`** in your browser.
 
 ---
 

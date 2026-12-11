@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from contextlib import asynccontextmanager
+import os
 from pathlib import Path
 
 from fastapi import FastAPI, Request
@@ -49,9 +50,24 @@ def create_app() -> FastAPI:
     async def handle_value_error(_req: Request, exc: ValueError):
         return JSONResponse(status_code=400, content={"detail": str(exc)})
 
+    allowed_origins = [
+        "http://127.0.0.1:5173",
+        "http://localhost:5173",
+        "http://127.0.0.1:5555",
+        "http://localhost:5555",
+    ]
+    space_host = os.environ.get("SPACE_HOST", "").strip()
+    if space_host:
+        allowed_origins.append(f"https://{space_host}")
+    extra_origins = os.environ.get("HARVEY_ALLOWED_ORIGINS", "")
+    for origin in extra_origins.split(","):
+        cleaned = origin.strip()
+        if cleaned and cleaned not in allowed_origins:
+            allowed_origins.append(cleaned)
+
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=["http://127.0.0.1:5173", "http://localhost:5173", "http://127.0.0.1:5555", "http://localhost:5555"],
+        allow_origins=allowed_origins,
         allow_methods=["*"],
         allow_headers=["*"],
     )
