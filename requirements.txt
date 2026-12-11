@@ -1,17 +1,50 @@
 # Zero-cost local-only dependencies (permissive open-source licences).
 # No cloud LLM SDKs (no openai, anthropic, google-generativeai, groq, etc.).
+
+# Web API & ASGI Server
 fastapi>=0.115,<1
 uvicorn>=0.34,<1
+starlette>=0.40,<2
+anyio>=4.0,<5
+h11>=0.14,<1
+click>=8.0,<9
+
+# Database & Schema Validation
 aiosqlite>=0.19,<1
 pydantic>=2.5,<3
+typing-extensions>=4.9,<5
+
+# HTTP Clients & Configuration
 httpx>=0.27.0,<1
+requests>=2.31,<3
 pyyaml>=6.0.1,<7
 python-dotenv>=1.0.1,<2
+
+# Web Research & HTML Parsing
 beautifulsoup4>=4.12.3,<5
+soupsieve>=2.5,<3
+lxml>=5.0,<7
 playwright>=1.40,<2
 scrapy>=2.11,<3
+
+# Local Embeddings & Scientific Stack (100% offline/local)
 sentence-transformers>=3.0,<7
-psutil>=5.9,<8
+torch>=2.2,<3
+transformers>=4.40,<6
+huggingface-hub>=0.24,<2
+tokenizers>=0.19,<1
+safetensors>=0.4,<1
+scikit-learn>=1.4,<2
+scipy>=1.11,<2
 numpy>=1.26,<3
-pytest>=8.0,<9
-pytest-asyncio>=0.23,<1
+tqdm>=4.66,<5
+
+# System Hardware Inspection & Packaging
+psutil>=5.9,<8
+packaging>=24.0,<27
+setuptools>=68.0
+wheel>=0.42
+
+# Testing
+pytest>=8.0,<10
+pytest-asyncio>=0.23,<2
